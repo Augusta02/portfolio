@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Augusta Alokam — Data Scientist &amp; Machine Learning Engineer | Lagos, Nigeria</title>
+<meta name="description" content="Augusta Alokam is a Data Scientist and Machine Learning Engineer in Lagos, Nigeria, building RAG systems, credit models, and ML infrastructure across Africa.">
+<meta name="keywords" content="Augusta Alokam, Augusta Nenye Alokam, Nene Alokam, Data Scientist Lagos, Machine Learning Engineer Nigeria, RAG systems, credit scoring, data engineering, LLM engineer Africa">
+<meta name="author" content="Augusta Alokam">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://augusta02.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Augusta Alokam — Data Scientist &amp; Machine Learning Engineer">
+<meta property="og:description" content="Data Scientist and Machine Learning Engineer in Lagos, Nigeria, building RAG systems, credit models, and ML infrastructure across Africa.">
+<meta property="og:url" content="https://augusta02.github.io/">
+<meta property="og:image" content="https://augusta02.github.io/images/profile.jpg">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Augusta Alokam — Data Scientist &amp; Machine Learning Engineer">
+<meta name="twitter:description" content="Data Scientist and Machine Learning Engineer in Lagos, Nigeria, building RAG systems, credit models, and ML infrastructure across Africa.">
+<meta name="twitter:image" content="https://augusta02.github.io/images/profile.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Augusta Alokam",
+  "alternateName": "Nene Alokam",
+  "url": "https://augusta02.github.io/",
+  "image": "https://augusta02.github.io/images/profile.jpg",
+  "jobTitle": "Data Scientist & Machine Learning Engineer",
+  "email": "mailto:alokamaugusta@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lagos",
+    "addressCountry": "NG"
+  },
+  "sameAs": [
+    "https://github.com/Augusta02",
+    "https://linkedin.com/in/alokamca",
+    "https://augustanenye.substack.com"
+  ],
+  "knowsAbout": ["Machine Learning", "Retrieval-Augmented Generation", "Credit Scoring", "Data Engineering", "Computer Vision", "Data Visualization"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,340;0,9..144,480;0,9..144,560;1,9..144,420&family=Work+Sans:wght@350;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F5EF;
+    --ink:#191A18;
+    --ink-soft:#4B4B45;
+    --muted:#8B8579;
+    --line:#DEDACE;
+    --accent:#26344D;
+    --accent-soft:#5C6D8C;
+    --max:720px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Work Sans', sans-serif;
+    font-weight:400;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  ::selection{background:var(--accent);color:var(--paper);}
+
+  a{color:inherit;}
+
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    font-weight:480;
+    margin:0;
+  }
+
+  .wrap{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- header ---------- */
+
+  header{
+    padding-top:34px;
+  }
+
+  .header-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    padding-bottom:20px;
+    border-bottom:1px solid var(--line);
+  }
+
+  .mark{
+    font-family:'Fraunces', serif;
+    font-weight:480;
+    font-size:17px;
+    letter-spacing:0.01em;
+    text-decoration:none;
+  }
+
+  nav{
+    display:flex;
+    gap:22px;
+  }
+
+  nav a{
+    font-size:14px;
+    color:var(--ink-soft);
+    text-decoration:none;
+    position:relative;
+    padding-bottom:2px;
+  }
+
+  nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0;
+    height:1px;
+    background:var(--ink);
+    transition:width 0.25s ease;
+  }
+
+  nav a:hover{color:var(--ink);}
+  nav a:hover::after{width:100%;}
+
+  /* ---------- hero ---------- */
+
+  .hero{
+    padding:76px 0 88px;
+    opacity:0;
+    transform:translateY(8px);
+    animation:rise 0.7s ease 0.1s forwards;
+  }
+
+  @keyframes rise{
+    to{opacity:1;transform:translateY(0);}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .hero{animation:none;opacity:1;transform:none;}
+  }
+
+  .hero h1{
+    font-size:clamp(34px, 5.4vw, 50px);
+    line-height:1.14;
+    letter-spacing:-0.01em;
+    max-width:11.5ch;
+  }
+
+  .hero-photo{
+    width:76px;
+    height:76px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:26px;
+    display:block;
+  }
+
+  .hero .role{
+    margin-top:18px;
+    color:var(--ink-soft);
+    font-size:16.5px;
+    max-width:52ch;
+  }
+
+  .hero .role em{
+    font-style:normal;
+    color:var(--accent);
+  }
+
+  .hero-meta{
+    margin-top:30px;
+    display:flex;
+    gap:26px;
+    flex-wrap:wrap;
+    font-size:14px;
+    color:var(--muted);
+  }
+
+  .hero-meta a{text-decoration:none;border-bottom:1px solid var(--line);}
+  .hero-meta a:hover{border-color:var(--ink);color:var(--ink);}
+
+  /* ---------- sections ---------- */
+
+  section{
+    padding:56px 0;
+    border-top:1px solid var(--line);
+  }
+
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:36px;
+  }
+
+  .section-head h2{
+    font-size:22px;
+    font-weight:480;
+  }
+
+  .section-head .count{
+    font-size:13px;
+    color:var(--muted);
+    font-family:'Work Sans', sans-serif;
+  }
+
+  /* about */
+
+  #about p{
+    max-width:58ch;
+    color:var(--ink-soft);
+    font-size:16px;
+  }
+
+  #about p + p{margin-top:16px;}
+
+  .about-list{
+    margin-top:28px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 12px;
+    padding:0;
+    list-style:none;
+  }
+
+  .about-list li{
+    font-size:13px;
+    color:var(--accent);
+    border:1px solid var(--line);
+    padding:6px 12px;
+    border-radius:2px;
+  }
+
+  /* entry list (work + writing share this pattern) */
+
+  .entry{
+    display:grid;
+    grid-template-columns:64px 1fr;
+    gap:20px;
+    padding:26px 0;
+    border-top:1px solid var(--line);
+    text-decoration:none;
+    color:inherit;
+  }
+
+  .entry:first-child{border-top:none;padding-top:0;}
+
+  .entry .year{
+    font-size:13px;
+    color:var(--muted);
+    padding-top:4px;
+    font-variant-numeric:tabular-nums;
+  }
+
+  .entry .title{
+    font-family:'Fraunces', serif;
+    font-size:19px;
+    font-weight:480;
+    line-height:1.35;
+    transition:color 0.18s ease;
+  }
+
+  .entry:hover .title{color:var(--accent);}
+
+  .entry .desc{
+    margin-top:8px;
+    color:var(--ink-soft);
+    font-size:14.5px;
+    max-width:52ch;
+  }
+
+  .entry .tags{
+    margin-top:12px;
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+  }
+
+  .entry .tags span{
+    font-size:11.5px;
+    color:var(--muted);
+  }
+
+  .entry .tags span:not(:last-child)::after{
+    content:"·";
+    margin-left:8px;
+    color:var(--line);
+  }
+
+  .entry .arrow{
+    display:inline-block;
+    margin-left:6px;
+    opacity:0;
+    transform:translateX(-3px);
+    transition:all 0.18s ease;
+  }
+
+  .entry:hover .arrow{opacity:1;transform:translateX(0);}
+
+  /* ---------- contact ---------- */
+
+  #contact{
+    padding-bottom:80px;
+  }
+
+  #contact h2{
+    font-size:26px;
+    max-width:16ch;
+    line-height:1.3;
+  }
+
+  .contact-links{
+    margin-top:26px;
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+  }
+
+  .contact-links a{
+    display:inline-flex;
+    align-items:baseline;
+    gap:10px;
+    text-decoration:none;
+    font-size:16px;
+    padding:10px 0;
+    border-top:1px solid var(--line);
+  }
+
+  .contact-links a:first-child{border-top:none;}
+
+  .contact-links a .label{
+    color:var(--muted);
+    font-size:12.5px;
+    min-width:70px;
+  }
+
+  .contact-links a:hover{color:var(--accent);}
+
+  footer{
+    padding:26px 0 40px;
+    font-size:12.5px;
+    color:var(--muted);
+    display:flex;
+    justify-content:space-between;
+  }
+
+  @media (max-width:560px){
+    .entry{grid-template-columns:1fr;gap:6px;}
+    .entry .year{order:2;padding-top:0;}
+    nav{gap:14px;}
+    nav a{font-size:13px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <div class="header-row">
+      <a class="mark" href="#top">Augusta Alokam</a>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <img class="hero-photo" src="images/profile.png" alt="Portrait of Augusta Alokam, Data Scientist based in Lagos, Nigeria">
+    <h1>Data science for systems people actually rely on.</h1>
+    <p class="role">I'm a data scientist and machine learning engineer building <em>credit models, retrieval systems, and data pipelines</em> for teams working on financial inclusion and public-interest problems across Africa. Currently based in Lagos.</p>
+    <div class="hero-meta">
+      <a href="mailto:alokamaugusta@gmail.com">alokamaugusta@gmail.com</a>
+      <a href="https://github.com/Augusta02" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/alokamca" target="_blank">LinkedIn</a>
+      <span>Lagos, Nigeria</span>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="section-head">
+      <h2>Selected work</h2>
+      <span class="count">05</span>
+    </div>
+
+    <a class="entry" href="https://github.com/Augusta02/mentalhealthfaq" target="_blank">
+      <span class="year">2026</span>
+      <div>
+        <div class="title">Mental health FAQ assistant <span class="arrow">→</span></div>
+        <p class="desc">A retrieval-augmented chatbot answering youth mental health questions, built for an AI assessment and shipped with a monitoring dashboard and evaluation harness.</p>
+        <div class="tags"><span>RAG</span><span>GPT-4o-mini</span><span>Flask</span><span>SQLite</span></div>
+      </div>
+    </a>
+
+    <a class="entry" href="https://github.com/Augusta02/Partial_image_segmentation" target="_blank">
+      <span class="year">2026</span>
+      <div>
+        <div class="title">Weakly-supervised segmentation <span class="arrow">→</span></div>
+        <p class="desc">A UNet trained with Partial Cross-Entropy loss on the LoveDA dataset, published in full with results.</p>
+        <div class="tags"><span>Computer vision</span><span>PyTorch</span><span>UNet</span></div>
+      </div>
+    </a>
+
+    <a class="entry" href="https://github.com/Augusta02/smart-legal-assistant" target="_blank">
+      <span class="year">2026</span>
+      <div>
+        <div class="title">Nigerian legal Q&amp;A chatbot <span class="arrow">→</span></div>
+        <p class="desc">A hybrid BM25 and semantic-retrieval assistant for navigating Nigerian legal text, with a custom evaluation harness and documented accuracy metrics.</p>
+        <div class="tags"><span>Hybrid search</span><span>Evaluation</span><span>NLP</span></div>
+      </div>
+    </a>
+
+    <a class="entry" href="https://public.tableau.com/views/HeathcareDashboard_17328895404100/HealthTrackerMetrics?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank">
+      <span class="year">2025</span>
+      <div>
+        <div class="title">Health tracker dashboard <span class="arrow">→</span></div>
+        <p class="desc">A Tableau dashboard surfacing individual health tracking metrics for at-a-glance monitoring.</p>
+        <div class="tags"><span>Tableau</span><span>Data visualization</span></div>
+      </div>
+    </a>
+
+    <a class="entry" href="https://public.tableau.com/views/refugeeanalysis/Dashboard2?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link" target="_blank">
+      <span class="year">2024</span>
+      <div>
+        <div class="title">Migration trends among forcibly displaced persons <span class="arrow">→</span></div>
+        <p class="desc">A Tableau dashboard analyzing migration patterns and trends among forcibly displaced populations.</p>
+        <div class="tags"><span>Tableau</span><span>Data visualization</span></div>
+      </div>
+    </a>
+  </section>
+
+  <section id="writing">
+    <div class="section-head">
+      <h2>Writing</h2>
+      <span class="count">01</span>
+    </div>
+
+    <a class="entry" href="https://substack.com/@augustanenye/note/c-326627332?utm_source=notes-share-action" target="_blank">
+      <span class="year">2026</span>
+      <div>
+        <div class="title">The quiet disappearance of Nigeria's tradespeople <span class="arrow">→</span></div>
+        <p class="desc">On the decline of skilled trades in Nigeria, and what vocational education reform and real industry partnerships could do about it.</p>
+        <div class="tags"><span>Opinion</span><span>Policy</span></div>
+      </div>
+    </a>
+  </section>
+
+  <section id="about">
+    <div class="section-head">
+      <h2>About</h2>
+    </div>
+    <p>I'm a data scientist working across credit intelligence, ML infrastructure, and applied NLP, with a focus on problems specific to African markets — thin-file credit scoring, multilingual retrieval, and systems that hold up outside well-resourced environments.</p>
+    <p>I'm finishing a computer science degree at the National Open University of Nigeria, currently deepening my LLM engineering practice through DataTalksClub's Zoomcamp. Outside of work, I train competitively as a middle-distance runner and I'm building Stride, an activewear label for Nigerian athletes.</p>
+    <ul class="about-list">
+      <li>Machine learning</li>
+      <li>LLM pipelines &amp; RAG</li>
+      <li>Credit scoring</li>
+      <li>Data engineering</li>
+      <li>Python</li>
+      <li>SQL</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Working on something I could help with?</h2>
+    <div class="contact-links">
+      <a href="mailto:alokamaugusta@gmail.com"><span class="label">Email</span>alokamaugusta@gmail.com</a>
+      <a href="https://linkedin.com/in/alokamca" target="_blank"><span class="label">LinkedIn</span>in/alokamca</a>
+      <a href="https://github.com/Augusta02" target="_blank"><span class="label">GitHub</span>github.com/Augusta02</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Augusta Alokam</span>
+    <span>Lagos, Nigeria</span>
+  </footer>
+
+</div>
+
+</body>
+</html>
